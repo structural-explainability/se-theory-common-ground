@@ -1,8 +1,9 @@
 # Research Doubts and Open Questions
 
 This document records the current research assessment,
-known limitations, unresolved questions, and safeguards
-against overclaiming for this theory.
+known limitations, and unresolved questions for this theory.
+Standing rules against overclaiming are recorded in
+[DECISIONS.md](./DECISIONS.md).
 
 For the three research criteria, doubt classifications,
 status definitions, and procedures, see the
@@ -135,48 +136,10 @@ whether its assumptions are satisfied.
 These questions concern the connection
 between a formal theorem and the scientific claim made about it.
 A theorem may be correct while its informal interpretation is too strong.
-Some of these doubts are addressed by permanent documentation
-rules rather than additional proofs.
+Concerns addressed by permanent documentation rules
+rather than additional proofs are recorded as standing rules in
+[DECISIONS.md](./DECISIONS.md).
 
-### UC-001. (STANDING RULES) Fragment-Relative Results
-
-#### Research criterion
-
-Scientific Adequacy
-
-#### Concern
-
-A reader might read a fragment result as a result for the full class of admissible frameworks.
-
-#### Current Knowledge
-
-Results hold for a stated referential fragment and a stated class of frameworks.
-They neither assert nor weaken Neutral Substrate's `ReferentialCommonGround`.
-
-#### Standing Rules
-
-1. State the fragment and framework class with every result.
-2. Do not cite a result as asserting or weakening `ReferentialCommonGround`.
-
-### UC-002. (STANDING RULES) Identity-Bearing Fragments
-
-#### Research criterion
-
-Scientific Adequacy
-
-#### Concern
-
-A reader might apply the results to fragments whose commitments assert identity.
-
-#### Current Knowledge
-
-Fragments whose commitments assert identity, co-reference, or persistence are out of scope.
-A realization needing substantive identity criteria is a separate downstream construction.
-
-See [DECISIONS.md](DECISIONS.md#identity-bearing-fragments).
-
-#### Standing Rules
-
-1. Do not apply these results to identity-bearing fragments.
+**None currently identified.**
 
 <!-- markdownlint-enable MD024 -->
