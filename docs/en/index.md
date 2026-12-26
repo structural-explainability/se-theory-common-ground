@@ -11,6 +11,7 @@ Lean source files under `SE/` are authoritative for formal definitions,
 predicates, assumptions, theorems, and proof obligations.
 
 - [Lean API Reference](https://structural-explainability.github.io/se-theory-common-ground/lean/)
+- [Leanguish Readings](https://structural-explainability.github.io/se-theory-common-ground/leanguish/)
 - [GitHub Repository](https://github.com/structural-explainability/se-theory-common-ground)
 - [Paper: Common Grounds (arXiv:2601.14271)](https://doi.org/10.48550/arXiv.2601.14271)
 - [Reference registries](https://github.com/structural-explainability/se-theory-common-ground/tree/main/reference)
