@@ -15,6 +15,8 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 - Leanguish pages on the documentation site, one for each Lean file,
   updated after every push.
+- Introduction and recommended starting points for the Leanguish pages,
+  in `reference/leanguish.toml`.
 
 ### Changed
 
@@ -25,6 +27,11 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   their text is unchanged, with Concern, Current Knowledge, and Standing Rules
   headed Context, Basis, and Rules. `DOUBTS.md` Register 3 now points to
   `DECISIONS.md`.
+
+### Fixed
+
+- `docs/en/index.md` described Neutral Substrate and linked to its paper.
+  It now describes Common Ground, its results and limits, and its own module structure.
 
 ---
 

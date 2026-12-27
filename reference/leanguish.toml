@@ -1,0 +1,49 @@
+# ============================================================
+# reference/leanguish.toml
+# ============================================================
+# Introduction and starting points for the Leanguish pages.
+#
+# WHY: Say what motivates this repository and which names to read first.
+# REQ: Names MUST be full Lean names that the reference tables list.
+# OBS: Descriptions, readings, and dependencies come from their own sources.
+#      Do not repeat them here.
+# OBS: This file is optional, and so is each entry.
+
+schema = "se-leanguish"
+schema_version = "0.1.0"
+
+# === Introduction ===
+
+[overview]
+# Plain text. A blank line starts a new paragraph.
+introduction = """
+Investigators may disagree about the cause of an equipment failure while
+agreeing on particular observations recorded during its investigation.
+However, the individual admissibility of their interpretations does not
+guarantee their compatibility with a proposed set of shared statements.
+
+Common Ground theory investigates the conditions under which different
+interpretive frameworks remain compatible with logically consistent
+statements expressed within a specified vocabulary. Its results are
+established for classical propositional logic. They provide a formal basis
+for determining when a limited body of shared information can support
+otherwise differing interpretations.
+"""
+
+# === Reading Order ===
+
+[reading]
+# A few names to read first, in order.
+start = [
+    "SE.CommonGround.Fragment.ReferentialFragment",
+    "SE.CommonGround.Scope.Permits",
+    "SE.CommonGround.Scope.NeutralOn",
+    "SE.CommonGround.Scope.neutralOn_iff_compatible",
+    "SE.CommonGround.Scope.dichotomy",
+]
+
+# Other names that deserve emphasis.
+highlight = [
+    "SE.CommonGround.Scope.neutralOn_of_avoids",
+    "SE.CommonGround.Result.not_compatible_bare_of_nontrivial",
+]
