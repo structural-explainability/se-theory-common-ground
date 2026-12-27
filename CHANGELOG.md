@@ -11,6 +11,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+---
+
+## [0.3.0] - 2026-12-27
+
 ### Added
 
 - Leanguish pages on the documentation site, one for each Lean file,
@@ -22,6 +26,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Uses Neutral Substrate v0.14.0.
 - Standing rules moved from `DOUBTS.md` (Register 3, entries marked
   STANDING RULES) to a new Standing Rules section of `DECISIONS.md`,
   following the SE Research Doubts Standard: doubts record open questions,
@@ -230,7 +235,8 @@ git push origin :refs/tags/vX.Y.Z
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-theory-common-ground/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-theory-common-ground/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/structural-explainability/se-theory-common-ground/releases/tag/v0.3.0
 [0.2.1]: https://github.com/structural-explainability/se-theory-common-ground/releases/tag/v0.2.1
 [0.2.0]: https://github.com/structural-explainability/se-theory-common-ground/releases/tag/v0.2.0
 [0.1.0]: https://github.com/structural-explainability/se-theory-common-ground/releases/tag/v0.1.0
