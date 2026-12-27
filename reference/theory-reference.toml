@@ -37,6 +37,7 @@ public_modules = [
     "SE.CommonGround.Scope.InScope",
     "SE.CommonGround.Scope.Dichotomy",
     "SE.CommonGround.Result.Independence",
+    "SE.CommonGround.Result.Neutrality",
     "SE.CommonGround.Spec",
 ]
 

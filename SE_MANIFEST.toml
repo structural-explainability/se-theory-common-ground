@@ -102,6 +102,13 @@ symbols = [
 path = "SE/CommonGround/Result/Independence.lean"
 reason = "Machine-checked independence of common ground from admissibility alone: when admissibility is the only condition on frameworks, only valid commitment sets are framework-compatible."
 
+[provides.formalization.vocabulary_neutrality]
+kind = "lean-theorem-set"
+status = "canonical"
+symbols = ["SE.CommonGround.Result.neutral_of_neutralOn"]
+path = "SE/CommonGround/Result/Neutrality.lean"
+reason = "Machine-checked neutrality of a satisfiable substrate over a vocabulary, for framework classes whose members are all neutral on that vocabulary."
+
 # === Scope ===
 
 [scope]
@@ -115,6 +122,7 @@ includes = [
     "characterization of neutral frameworks as compatible with every satisfiable theory over the vocabulary",
     "the scope dichotomy",
     "independence of common ground from admissibility alone",
+    "neutrality of satisfiable substrates for framework classes neutral on a vocabulary",
     "machine-checked Lean definitions and theorems",
     "theory-reference declarations and generated reference artifacts",
 ]

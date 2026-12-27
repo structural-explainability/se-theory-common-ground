@@ -18,6 +18,7 @@ public import SE.CommonGround.Scope.InScope
 public import SE.CommonGround.Scope.Dichotomy
 
 public import SE.CommonGround.Result.Independence
+public import SE.CommonGround.Result.Neutrality
 
 /-!
 # Common Ground

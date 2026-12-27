@@ -238,3 +238,12 @@ lean_symbol = "SE.CommonGround.Result.not_compatible_bare_of_nontrivial"
 lean_kind = "theorem"
 source_module = "SE.CommonGround.Result.Independence"
 description = "A nontrivial referential fragment is not framework-compatible when admissibility is the only condition on frameworks."
+
+[theorem.NeutralOfNeutralOn]
+order = 26
+id = "NeutralOfNeutralOn"
+name = "Neutrality for frameworks neutral on a vocabulary"
+lean_symbol = "SE.CommonGround.Result.neutral_of_neutralOn"
+lean_kind = "theorem"
+source_module = "SE.CommonGround.Result.Neutrality"
+description = "A substrate whose commitments are satisfiable and lie in a vocabulary is neutral when every admissible framework is neutral on that vocabulary. This result does not establish neutrality by design."

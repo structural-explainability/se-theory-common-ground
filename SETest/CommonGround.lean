@@ -15,8 +15,7 @@ import SETest.CommonGround.Scope.Interface
 import SETest.CommonGround.Scope.InScope
 import SETest.CommonGround.Scope.Dichotomy
 import SETest.CommonGround.Result.Independence
-import SETest.CommonGround.Model.DecisionRecord
-import SETest.CommonGround.Result.Independence
+import SETest.CommonGround.Result.Neutrality
 import SETest.CommonGround.Model.DecisionRecord
 import SETest.CommonGround.Spec
 

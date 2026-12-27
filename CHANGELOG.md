@@ -17,6 +17,8 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   updated after every push.
 - Introduction and recommended starting points for the Leanguish pages,
   in `reference/leanguish.toml`.
+- `Result/Neutrality.lean`: a satisfiable substrate over a vocabulary is
+  neutral when every admissible framework is neutral on that vocabulary.
 
 ### Changed
 
@@ -32,6 +34,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 - `docs/en/index.md` described Neutral Substrate and linked to its paper.
   It now describes Common Ground, its results and limits, and its own module structure.
+- Duplicate imports in the test inventory.
 
 ### Removed
 

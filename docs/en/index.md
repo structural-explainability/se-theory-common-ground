@@ -74,6 +74,7 @@ flowchart TB
     end
     subgraph L4["Result"]
         J["Independence from Admissibility"]
+        K["Neutrality for Frameworks Neutral on a Vocabulary"]
     end
 
     A --> B
@@ -87,6 +88,8 @@ flowchart TB
     H --> I
     C --> J
     F --> J
+    H --> K
+    J --> K
 
     style L1 fill:#f5f5f5,stroke:#b0b0b0
     style L2 fill:#f5f5f5,stroke:#b0b0b0
