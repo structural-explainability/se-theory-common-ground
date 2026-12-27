@@ -33,6 +33,14 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - `docs/en/index.md` described Neutral Substrate and linked to its paper.
   It now describes Common Ground, its results and limits, and its own module structure.
 
+### Removed
+
+- Files copied from Neutral Substrate that nothing here used:
+  copies of its negation and proposition carrier modules in `Result/`,
+  an empty `NeutralityCorollary.lean`, the generated registries in
+  `data/neutral-substrate/`, and the SE-100 basis, audit, and scripts.
+  The declarations, references, and public import surface are unchanged.
+
 ---
 
 ## [0.2.1] - 2026-10-30

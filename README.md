@@ -61,8 +61,6 @@ import SE.CommonGround
 
 Maintain:
 
-- `scripts/get-basis.ps1` update `$ExpectedItemCount` from the paper
-- `formalization/source/se110-lean-basis.md` - from the paper
 - `lakefile.toml`
 - `lean-toolchain`
 - `reference/theory-reference.toml` - hand-maintained configuration
